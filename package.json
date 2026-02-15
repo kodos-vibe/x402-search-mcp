@@ -1,0 +1,26 @@
+{
+  "name": "@x402/private-search-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for private web search via x402 micropayments. Zero logging, no API keys, no human signup.",
+  "type": "module",
+  "bin": {
+    "x402-search-mcp": "./dist/index.js"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": ["mcp", "x402", "search", "private", "web-search", "ai-agent", "usdc", "base"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "x402-fetch": "^1.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0",
+    "@types/node": "^22.0.0"
+  }
+}
